@@ -11,6 +11,11 @@ scent profile, followable steps, safety, vividness):
   plus a maceration step (4 weeks, shake daily, filter).
 - Safety: a patch test plus keeping the alcohol blend away from flame.
 - Length: 279 characters, inside the 1-280 gate with 1 char to spare.
+- Parent revision (verification pass): re-read against the sealed gate
+  (1-280 chars, UTF-8, non-blank) and the judge brief — fidelity,
+  followability, safety — and kept the recipe unchanged because all
+  14 public notes, the proportions, the maceration step and the
+  safety note are already carried by the single text.
 """
 
 import os
